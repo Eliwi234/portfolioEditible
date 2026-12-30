@@ -1,0 +1,18 @@
+{
+  "projects": {
+    "default": "ahmad-eliwi-portfolio"
+  },
+  "targets": {
+    "ahmad-eliwi-portfolio": {
+      "hosting": {
+        "portfolio": [
+          "ahmad-eliwi-portfolio"
+        ],
+        "dashboard": [
+          "ahmad-eliwi-dashboard"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

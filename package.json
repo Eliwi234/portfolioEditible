@@ -1,0 +1,23 @@
+{
+  "name": "portfolio-system",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev:portfolio": "pnpm --filter portfolio dev",
+    "dev:dashboard": "pnpm --filter dashboard dev",
+    "build": "pnpm --filter portfolio build && pnpm --filter dashboard build",
+    "build:portfolio": "pnpm --filter portfolio build",
+    "build:dashboard": "pnpm --filter dashboard build",
+    "lint": "pnpm -r lint",
+    "seed": "tsx scripts/seed.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

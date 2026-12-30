@@ -1,0 +1,1 @@
+import{g as d,e as o,f as n,h as c,i,k as s,l as p,T as l}from"./index-O88LH7gx.js";const e="projects",m=async()=>(await d(o(s,e))).docs.map(a=>({id:a.id,...a.data()})).sort((a,r)=>(a.order??0)-(r.order??0)),u=async t=>(await p(o(s,e),{...t,createdAt:l.now()})).id,w=async(t,a)=>{await n(c(s,e,t),a)},f=async t=>{await i(c(s,e,t))};export{u as a,f as d,m as g,w as u};

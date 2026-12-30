@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #0f0f1a;
+    color: #f1f5f9;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0f0f1a;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(99, 102, 241, 0.4);
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(99, 102, 241, 0.7);
+  }
+}
+
+@layer components {
+  .input-field {
+    @apply w-full px-4 py-2.5 bg-white/5 border border-[rgba(99,102,241,0.2)] rounded-xl text-text-primary placeholder-[#64748b] focus:outline-none focus:border-accent-indigo focus:bg-white/10 transition-all text-sm;
+  }
+
+  .label-field {
+    @apply block text-sm font-medium text-text-secondary mb-2;
+  }
+
+  .card {
+    @apply bg-[#1a1a2e] border border-[rgba(99,102,241,0.15)] rounded-2xl;
+  }
+
+  .btn-primary {
+    @apply flex items-center gap-2 px-4 py-2.5 bg-gradient-to-r from-accent-indigo to-accent-cyan text-white text-sm font-semibold rounded-xl shadow-glow-indigo hover:opacity-90 transition-all;
+  }
+}

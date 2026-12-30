@@ -1,0 +1,1 @@
+import{f as d,h as o,q as n,o as r,e as g,g as i,i as m,k as a}from"./index-O88LH7gx.js";const e="messages",y=async()=>{const s=n(g(a,e),r("createdAt","desc"));return(await i(s)).docs.map(c=>({id:c.id,...c.data()}))},l=async(s,t)=>{await d(o(a,e,s),{read:t})},q=async s=>{await m(o(a,e,s))};export{q as d,y as g,l as m};

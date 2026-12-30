@@ -1,0 +1,35 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Projects: public read, authenticated write
+    match /projects/{projectId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    
+    // Skills: public read, authenticated write
+    match /skills/{skillId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    
+    // Experiences: public read, authenticated write
+    match /experiences/{expId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    
+    // Profile: public read, authenticated write
+    match /profile/{doc} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+    
+    // Messages: public create (contact form), authenticated read/delete
+    match /messages/{msgId} {
+      allow create: if true;
+      allow read, delete, update: if request.auth != null;
+    }
+  }
+}

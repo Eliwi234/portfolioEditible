@@ -1,0 +1,1 @@
+import{g as n,e as c,f as i,h as e,l,k as t,i as r}from"./index-O88LH7gx.js";const o="skills",k=async()=>(await n(c(t,o))).docs.map(a=>({id:a.id,...a.data()})).sort((a,d)=>(a.order??0)-(d.order??0)),u=async s=>(await l(c(t,o),s)).id,f=async(s,a)=>{await i(e(t,o,s),a)},g=async s=>{await r(e(t,o,s))};export{u as a,g as d,k as g,f as u};
